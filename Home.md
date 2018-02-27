@@ -44,6 +44,8 @@ Apart from the explicit creation of struct by giving each field a value, complex
 
 - The `new_from()` method takes a complex number of the other type (exponential if we want a coordinate one) and transforms it into a complex of the desire type.
 
+- Since v0.3.3 the casting functionality is expanded. The `From` trait is implemented for both NumComplex and ExpComplex and for the num_traits crate Complex64.
+
 **Example**
 
 ```
@@ -66,8 +68,8 @@ let complex_from_cast = 1.complex();
 let complex_from_cast = 1.0f64.complex();
 let my_int = 1u32;
 let complex_from_cast = my_int.complex();
-//This one will be replaced with an implicit conversion in next version
-let num_complex_from_cast = NumComplex::new_from(1.complex);
+
+let num_complex_from_cast: NumComplex = 1.complex().into();
 ```
 
 ### Operating with complex numbers
