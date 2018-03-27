@@ -1,7 +1,8 @@
 # Complex
 
 ## What is it?
-Complex is a struct representation of a complex number in the usual form
+Complex is a struct representation of a complex number in the [usual form](https://en.wikipedia.org/wiki/Complex_number)
+
 (a + b*i)
 
 ## Methods
@@ -32,7 +33,7 @@ _Method:_   `arg(&self) -> f64`
 Takes no arguments, returns the argument (angle) of the equivalent EComplex in radians
 ***
 ### argd
-
+_Method:_   `argd(&self) -> f64`
 
 Takes no arguments, returns the argument (angle) of the equivalent EComplex in degrees
 ***
@@ -42,9 +43,9 @@ _Method:_   `sqrt(&self) -> Result<Vec<Complex>, &'static str>`
 Takes no arguments, returns the two square roots of the number
 ***
 ### root
-_Method:_   `root(&self, n: usize) -> Result<Vec<ExpComplex>, &'static str>`
+_Method:_   `root(&self, n: usize) -> Result<Vec<Complex>, &'static str>`
 
-Takes a usize, returns n possible nth roots of a number or an error if it fails.
+Takes a usize, returns n possible nth roots of a number or a string error if it fails.
 ***
 ### powi
 _Method:_   `powi(&self, p: isize) -> Complex`
