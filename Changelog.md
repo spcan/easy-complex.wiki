@@ -6,6 +6,7 @@
  - Add `tanh()` (**EComplex** implementation is scheduled for optimization)
  - Add equality comparison between **Complex** and **EComplex**
  - Shorten function names for ease of use
+ - Add tests to the lib
  - Update and expand documentation
 
 ## Version 0.3.3
