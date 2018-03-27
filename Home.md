@@ -16,15 +16,26 @@ If you are not using cargo, here's the link to the crate: [https://crates.io/cra
 
 ## 2. Including it in your files and using it
 
-To include the crate use ```extern crate easy_complex;``` for cargo to include it automatically.
+To include the crate use 
+```rust
+extern crate easy_complex;
+```
+ for cargo to include it automatically.
 
 The complex numbers in the crate are contained in two structs: ```EComplex``` and ```Complex```, the exponential and coordinate representations of complex numbers respectively.
 
-To include them do ```use easy_complex::{EComplex, Complex};```. This allows you to use them and operate with them.
+To include them do
+```rust
+use easy_complex::{EComplex, Complex};
+```
+ This allows you to use them and operate with them.
 
 The crate also allows you to convert explicitly the numeric types (integer, unsigned integer and float) into complex numbers.
 
-To include the explicit cast of the standard numeric types do ```use easy_complex::ContainedInComplex;```.
+To include the explicit cast of the standard numeric types do 
+```rust
+use easy_complex::ContainedInComplex;
+```
 
 ## 3. Usage
 
@@ -51,7 +62,7 @@ Apart from the explicit creation of struct by giving each field a value, complex
 
 **Example**
 
-```
+```rust
 let test_complex = EComplex {module: 1.0, arg: 1.0}
 let exp_complex = EComplex::new();
 let num_complex = Complex::new();
@@ -66,7 +77,7 @@ Casting numbers to integers transforms them into a complex with no imaginary par
 
 **Example**
 
-```
+```rust
 let complex_from_cast = 1.complex();
 let complex_from_cast = 1.0f64.complex();
 let my_int = 1u32;
@@ -80,7 +91,7 @@ The main focus of this crate is to make operations between complex numbers easy 
 
 **Example**
 
-```
+```rust
 //These two represent the same number (1)
 let complex_1 = EComplex {module: 1.0, arg: 0.0};
 let complex_2 = Complex {real: 1.0, imag: 0.0};
